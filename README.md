@@ -1,5 +1,6 @@
 # Contact Management System
 
+<<<<<<< HEAD
 ## 📌 Description
 
 The Contact Management System is a Java console-based application developed using Object-Oriented Programming (OOP) principles and Maven. It enables users to manage contacts by adding, searching, updating, deleting, and viewing contact details through a menu-driven interface.
@@ -61,3 +62,32 @@ src
 ## 👩‍💻 Developed By
 
 **Vrushali Patil**
+=======
+A Java-based Contact Management System developed as part of the ShadowFox Java Development Internship.
+
+## Features
+
+- Add Contact
+- View Contacts
+- Search Contact
+- Update Contact
+- Delete Contact
+- Email Validation
+- Phone Number Validation
+- Duplicate Phone Number Check
+
+## Technologies Used
+
+- Java 21
+- IntelliJ IDEA
+- Git
+- GitHub
+
+## Concepts Used
+
+- OOP
+- Encapsulation
+- ArrayList
+- CRUD Operations
+- Regular Expressions (Regex)
+>>>>>>> 95d153f82072e80740947ac373165bc63e1dfe33
